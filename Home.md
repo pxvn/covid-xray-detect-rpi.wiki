@@ -38,6 +38,6 @@
 
 > # Feel free to contribute! See CONTRIBUTING.md for guidelines.
 
-# License 📜
+### License 📜
 
 This project is licensed under the MIT License. See the LICENSE file for details.
